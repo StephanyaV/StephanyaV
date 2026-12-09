@@ -7,7 +7,7 @@ I build scalable web applications, RESTful APIs, and automated data workflows us
 - 🔭 Currently building: **Expedientes-App** (Full-Stack Legal Case Management System) & AI/automation tooling
 - 🌱 Focusing on: **Full-Stack Architecture, Machine Learning, Bayesian Modeling & Cloud Deployment**
 - ☁️ Certified in: **AWS Cloud Foundations** & **Intermediate Python**
-- 📫 Reach me via [Upwork](https://www.upwork.com/freelancers/~01840cc3b9cee20eb0) or [LinkedIn](www.linkedin.com/in/nadxielly-vazquez-59533133b)
+- 📫 Reach me via [Upwork](https://www.upwork.com/freelancers/~01840cc3b9cee20eb0) or [LinkedIn](www.linkedin.com/in/nadxiellyvazquez)
 
 ---
 
